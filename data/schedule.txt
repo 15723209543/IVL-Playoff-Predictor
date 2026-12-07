@@ -1,0 +1,13 @@
+# match_id summer_date autumn_date slot_a slot_b
+# r=regular rank, w=winner, l=loser, high/low=rank among two losers
+p1 08-08 12-19 r5 r6
+p2 08-08 12-19 r7 r8
+p3 08-09 12-20 lp1 wp2
+m1 08-20 12-31 wp1 wp3
+m2 08-20 12-31 r1 r4
+m3 08-20 12-31 r2 r3
+m4 08-21 01-01 low wm1
+m5 08-21 01-01 wm2 wm3
+m6 08-22 01-02 high wm4
+m7 08-22 01-02 lm5 wm6
+m8 08-23 01-03 wm5 wm7
